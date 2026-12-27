@@ -1,0 +1,34 @@
+project:
+  type: website
+  output-dir: docs
+    
+website:
+  title: "STA 9750 Portfolio"
+  description: "Course Projects for STA 9750 at Baruch College"
+  site-url: "https://riveramatthew.github.io/STA9750-2025-FALL/"
+  navbar:
+    background: primary
+    search: false
+    right:
+      - text: "Home"
+        href: index.qmd
+      - text: "About"
+        href: about.qmd
+      - text: "Projects"
+        href: projects.qmd
+        menu:
+        - text: "Mini-Project 01"
+          href: mp01.qmd
+        - text: "Mini-Project 02"          
+          href: mp02.qmd
+        - text: "Mini-Project 03"
+          href: mp03.qmd
+        - text: "Mini-Project 04"
+          href: mp04.qmd
+format:
+  html:
+    theme: 
+      sandstone
+    toc: false
+editor:
+  mode: source
