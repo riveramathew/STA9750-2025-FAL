@@ -1,0 +1,44 @@
+---
+title: "Completed Projects"
+---
+
+# Completed Mini-Projects
+
+Below is a summary of the mini-projects completed for STA 9750:
+
+0. [Mini-Project 00](mp00.qmd)
+2. [Mini-Project 01](mp01.qmd)
+2. [Mini-Project 02](mp02.qmd)
+3. [Mini-Project 03](mp03.qmd)
+4. [Mini-Project 04](mp04.qmd)
+
+# STA9750 Mini-Projects Overview
+
+This page contains links and descriptions for each mini-project completed during the course.
+
+---
+
+## Mini-Project 00: Template Setup
+- **Description:** Starter template for all future mini-projects, including standard folder structure and HTML template.
+- **Visualization/Dashboard:** [Link to template HTML](mp00.html)
+- **Downloadable Dataset/Report:** N/A
+
+---
+
+## Mini-Project 01: [Project Name]
+- **Description:** Brief description of what the project does.
+- **Visualization/Dashboard:** [Link to template HTML](mp01.html)
+- **Downloadable Dataset/Report:** [Link to dataset/report]
+
+---
+
+## Mini-Project 02: [Project Name]
+- **Description:** ...
+- **Visualization/Dashboard:** ...
+- **Downloadable Dataset/Report:** ...
+
+---
+
+### Notes
+- You can expand this page as new mini-projects are completed.
+- Include screenshots or embedded plots for dashboards if desired.
